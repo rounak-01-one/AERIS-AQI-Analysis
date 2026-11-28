@@ -14,7 +14,11 @@ import {
   DataExplorerResponse
 } from './types';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8088/api';
+const API_BASE =
+  import.meta.env.VITE_API_URL ||
+  (typeof window !== 'undefined' && window.location.port === '5175'
+    ? 'http://localhost:8088/api'
+    : '/api');
 
 async function fetchJSON<T>(endpoint: string, options?: RequestInit): Promise<T> {
   const response = await fetch(`${API_BASE}${endpoint}`, options);
