@@ -27,7 +27,7 @@ async function fetchJSON<T>(endpoint: string, options?: RequestInit): Promise<T>
     try {
       const errData = await response.json();
       if (errData && errData.detail) errorMsg = errData.detail;
-    } catch {}
+    } catch { }
     throw new Error(errorMsg);
   }
   return response.json();
@@ -35,7 +35,7 @@ async function fetchJSON<T>(endpoint: string, options?: RequestInit): Promise<T>
 
 export const api = {
   getMetadata: () => fetchJSON<MetadataResponse>('/metadata'),
-  
+
   getOverview: (startDate?: string, endDate?: string) => {
     const params = new URLSearchParams();
     if (startDate) params.append('start_date', startDate);

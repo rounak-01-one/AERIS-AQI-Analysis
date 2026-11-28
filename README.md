@@ -4,6 +4,13 @@
 **B.Tech Minor Project — Computer Science & Engineering**  
 *A modern, premium environmental analytics web application featuring high-precision machine learning forecasting ($R^2 \ge 0.95$), multi-city spatiotemporal intelligence, CPCB standard compliance, and real-time Pan-India city exploration.*
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-aeris--aqi--analysis.onrender.com-059669?style=for-the-badge&logo=render&logoColor=white)](https://aeris-aqi-analysis.onrender.com)
+[![FastAPI Docs](https://img.shields.io/badge/API%20Docs-Swagger%20UI-0284c7?style=for-the-badge&logo=fastapi&logoColor=white)](https://aeris-aqi-analysis.onrender.com/docs)
+[![Tests Passing](https://img.shields.io/badge/Tests-15%2F15%20Passing-16a34a?style=for-the-badge&logo=pytest&logoColor=white)](https://aeris-aqi-analysis.onrender.com)
+
+> 🚀 **Live Web Application:** [https://aeris-aqi-analysis.onrender.com](https://aeris-aqi-analysis.onrender.com)  
+> 📖 **Interactive API Documentation:** [https://aeris-aqi-analysis.onrender.com/docs](https://aeris-aqi-analysis.onrender.com/docs)
+
 ---
 
 ## 💎 Project Overview & Design Philosophy
@@ -92,9 +99,17 @@ AERIS Web Application
 
 ---
 
-## ⚡ Quick Setup & 1-Click Launch
+## ⚡ Quick Setup & Launch
 
-### Option 1: Automatic 1-Click Launch (Windows)
+### 🌐 Access Live Web Application (No Installation Required)
+Open the deployed cloud platform directly in your browser:  
+👉 **[https://aeris-aqi-analysis.onrender.com](https://aeris-aqi-analysis.onrender.com)**
+
+---
+
+### Local Installation & Setup
+
+#### Option 1: Automatic 1-Click Launch (Windows)
 Double-click the included `start.bat` file in the root folder, or run in PowerShell:
 ```powershell
 .\start.bat

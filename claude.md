@@ -5,7 +5,8 @@
 > **Academic Scope:** B.Tech Minor Project (Computer Science & Engineering)  
 > **Author / Student:** Priyanshu Kumar  
 > **Architecture:** Decoupled Full-Stack Web Application (React 19 + TypeScript + Vite + Tailwind CSS + FastAPI + Scikit-Learn + SQLite)  
-> **Status:** Production-Ready & Formally Evaluated (15/15 Automated Unit & API Tests Passed, $R^2 = 0.9553$)
+> **Status:** Production-Ready & Formally Evaluated (15/15 Automated Unit & API Tests Passed, $R^2 = 0.9553$)  
+> **Live Deployment:** [https://aeris-aqi-analysis.onrender.com](https://aeris-aqi-analysis.onrender.com)  
 
 ---
 
