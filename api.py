@@ -76,6 +76,20 @@ def startup_event():
 
 
 # ==============================================================================
+# 0. Health Check & Root Endpoints
+# ==============================================================================
+@app.get("/")
+@app.get("/api")
+def root_health():
+    return {
+        "status": "healthy",
+        "app": "AERIS — Air Quality Intelligence Platform",
+        "version": "2.0.0",
+        "docs": "/docs"
+    }
+
+
+# ==============================================================================
 # 1. Metadata & Dataset Status Endpoints
 # ==============================================================================
 @app.get("/api/metadata")

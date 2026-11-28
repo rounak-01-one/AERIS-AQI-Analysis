@@ -36,6 +36,5 @@ Thumbs.db
 .idea/
 *.log
 
-# Internal prompts & agent planning docs
-claude.md
+# Internal raw prompts
 requirements.md

@@ -1,7 +1,7 @@
 # AERIS — Air Quality Intelligence
 ### *Explore air quality. Understand pollution. Make informed decisions.*
 
-**B.Tech Minor Project — Computer Science & Engineering (Data Science)**  
+**B.Tech Minor Project — Computer Science & Engineering**  
 *A modern, premium environmental analytics web application featuring high-precision machine learning forecasting ($R^2 \ge 0.95$), multi-city spatiotemporal intelligence, CPCB standard compliance, and real-time Pan-India city exploration.*
 
 ---
