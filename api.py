@@ -76,7 +76,7 @@ def startup_event():
 
 
 # ==============================================================================
-# 1. Metadata & Dataset Status Endpoints!
+# 1. Metadata & Dataset Status Endpoints
 # ==============================================================================
 @app.get("/api/metadata")
 def get_metadata():
