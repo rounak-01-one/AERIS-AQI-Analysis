@@ -3,7 +3,7 @@
     "services": {
         "app": {
             "root": ".",
-            "entrypoint": "api:app"
+            "entrypoint": "api.py"
         },
         "frontend": {
             "root": "frontend",
