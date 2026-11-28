@@ -12,6 +12,7 @@ load_dotenv()
 
 from fastapi import FastAPI, UploadFile, File, Query, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 import pandas as pd
 import numpy as np
@@ -76,10 +77,10 @@ def startup_event():
 
 
 # ==============================================================================
-# 0. Health Check & Root Endpoints
+# 0. Health Check Endpoints
 # ==============================================================================
-@app.get("/")
 @app.get("/api")
+@app.get("/api/health")
 def root_health():
     return {
         "status": "healthy",
@@ -613,3 +614,20 @@ def get_experiments(limit: int = 50):
         "model_experiments": exp_df.to_dict(orient="records"),
         "live_queries": live_df.to_dict(orient="records")
     }
+
+
+# ==============================================================================
+# 11. Static Frontend Mounting (Single Full-Stack Web Service on Render)
+# ==============================================================================
+frontend_dist = os.path.join(os.path.dirname(__file__), "frontend", "dist")
+if os.path.exists(frontend_dist):
+    app.mount("/", StaticFiles(directory=frontend_dist, html=True), name="static")
+else:
+    @app.get("/")
+    def fallback_root():
+        return {
+            "status": "healthy",
+            "app": "AERIS — Air Quality Intelligence Platform",
+            "message": "Backend API is running. Build frontend with 'npm run build' to serve UI.",
+            "docs": "/docs"
+        }
