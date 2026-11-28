@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AERIS — Air Quality Intelligence
 ### *Explore air quality. Understand pollution. Make informed decisions.*
 
@@ -185,3 +186,6 @@ tests/test_preprocessing.py::TestPreprocessing::test_cpcb_subindex_pm25 PASSED [
 
 ### Q3: How does Indian CPCB AQI differ from the US EPA AQI?
 > **Answer:** Indian CPCB National AQI is based on 8 pollutants ($PM2.5, PM10, NO_2, SO_2, CO, O_3, NH_3, Pb$). It calculates sub-indices for each monitored pollutant using official piecewise linear interpolation. The overall AQI is governed by the **maximum** sub-index among all monitored pollutants, valid only if at least 3 pollutants are monitored, and at least one is $PM2.5$ or $PM10$. US EPA AQI uses different concentration thresholds and does not include Ammonia ($NH_3$).
+=======
+# AERIS-AQI-Analysis
+>>>>>>> 7a1eaed51c9f34efa51ee94ba60a6f55d051b13c
